@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:19:25Z",
+ "generated": "2026-12-07T06:15:57Z",
  "latest": {
   "pravo-bashkortostan|russia/bashkortostan/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1404,
     "source_in_scope": 1404
    },
-   "check_id": "ru-pravo-bashkortostan-20261206T052513Z",
+   "check_id": "ru-pravo-bashkortostan-20261207T052449Z",
    "commits": null,
    "corpus": "russia/bashkortostan/acts",
    "error": null,
-   "finished": "2026-12-06T05:25:52Z",
+   "finished": "2026-12-07T05:25:25Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region02: 1404 law-type documents listed (every page read); 1404 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1404 law-type documents in block region02; newest published 2026-12-03",
    "source": "pravo-bashkortostan",
-   "started": "2026-12-06T05:25:13Z",
+   "started": "2026-12-07T05:24:49Z",
    "unexplained": 0,
    "update": {
     "parts": []
