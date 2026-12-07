@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Bashkortostan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-06 05:25 UTC, Republic of Bashkortostan: Official Internet Portal of Legal Information (region02): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-07 05:25 UTC, Republic of Bashkortostan: Official Internet Portal of Legal Information (region02): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Republic of Bashkortostan: Official Internet Portal of Legal Information (region02)](http://publication.pravo.gov.ru/documents/block/region02) | `zakony-<year>/` | daily | 2026-12-06 05:25 UTC | no change | watched |
+| [Republic of Bashkortostan: Official Internet Portal of Legal Information (region02)](http://publication.pravo.gov.ru/documents/block/region02) | `zakony-<year>/` | daily | 2026-12-07 05:25 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 05:24](checks/2026-12.md#ru-pravo-bashkortostan-20261207t052449z) | pravo-bashkortostan | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:25](checks/2026-12.md#ru-pravo-bashkortostan-20261206t052513z) | pravo-bashkortostan | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:27](checks/2026-12.md#ru-pravo-bashkortostan-20261205t052710z) | pravo-bashkortostan | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 08:04](checks/2026-12.md#ru-pravo-bashkortostan-20261204t080408z) | pravo-bashkortostan | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
