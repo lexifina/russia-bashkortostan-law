@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:16:06Z",
+ "generated": "2026-12-09T16:08:18Z",
  "latest": {
   "pravo-bashkortostan|russia/bashkortostan/acts": {
    "attempt": 1,
@@ -12,26 +12,52 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1404,
+    "checked": 1425,
     "current": 1404,
     "gone": 0,
     "held": 1404,
     "newest_in_repo": "2026-12-03",
-    "pending": 0,
+    "pending": 21,
     "repo": 1404,
-    "source_in_scope": 1404
+    "source_in_scope": 1425
    },
-   "check_id": "ru-pravo-bashkortostan-20261208T052308Z",
-   "commits": null,
+   "check_id": "ru-pravo-bashkortostan-20261209T151352Z",
+   "commits": {
+    "count": 2,
+    "from": "9676eaa11f62f46dae413ee8f65831f7be699e32",
+    "to": "fd3ae45667940553fdf119dbc5a3f163dbbef850"
+   },
    "corpus": "russia/bashkortostan/acts",
    "error": null,
-   "finished": "2026-12-08T05:23:44Z",
+   "finished": "2026-12-09T15:14:40Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region02: 1404 law-type documents listed (every page read); 1404 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region02: 1425 law-type documents listed (every page read); 1404 held here; 21 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "0200202612090001",
+     "0200202612090002",
+     "0200202612090003",
+     "0200202612090004",
+     "0200202612090005",
+     "0200202612090006",
+     "0200202612090007",
+     "0200202612090008",
+     "0200202612090009",
+     "0200202612090010",
+     "0200202612090011",
+     "0200202612090012",
+     "0200202612090013",
+     "0200202612090014",
+     "0200202612090015",
+     "0200202612090016",
+     "0200202612090017",
+     "0200202612090018",
+     "0200202612090019",
+     "0200202612090020",
+     "0200202612090021"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +65,48 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "0200202612090001",
+     "0200202612090002",
+     "0200202612090003",
+     "0200202612090004",
+     "0200202612090005",
+     "0200202612090006",
+     "0200202612090007",
+     "0200202612090008",
+     "0200202612090009",
+     "0200202612090010",
+     "0200202612090011",
+     "0200202612090012",
+     "0200202612090013",
+     "0200202612090014",
+     "0200202612090015",
+     "0200202612090016",
+     "0200202612090017",
+     "0200202612090018",
+     "0200202612090019",
+     "0200202612090020",
+     "0200202612090021"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1404 law-type documents in block region02; newest published 2026-12-03",
+   "snapshot": "1425 law-type documents in block region02; newest published 2026-12-09",
    "source": "pravo-bashkortostan",
-   "started": "2026-12-08T05:23:08Z",
+   "started": "2026-12-09T15:13:52Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261209-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +115,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 176,
+    "versions_checked": 177,
     "versions_differ": 0
    }
   }
