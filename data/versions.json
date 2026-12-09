@@ -1672,12 +1672,21 @@
     },
     {
      "from": "2026-12-03",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-08",
+     "status": "replaced",
      "text_as_of": null,
      "units": 104,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region02",
      "sha256": "1cae4014fc1ecc884e237b350be6fc71787fe6fde833757b1e1b72b29fedebcd"
+    },
+    {
+     "from": "2026-12-09",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 125,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region02",
+     "sha256": "03472acd5f4fcd71fa68537c16e0c397161213e322c3ec04273edffc544d2038"
     }
    ]
   }
