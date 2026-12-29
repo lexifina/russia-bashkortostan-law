@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:11:52Z",
+ "generated": "2026-12-29T15:06:46Z",
  "latest": {
   "pravo-bashkortostan|russia/bashkortostan/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-bashkortostan-20261226T210924Z",
+   "check_id": "ru-pravo-bashkortostan-20261229T150413Z",
    "commits": null,
    "corpus": "russia/bashkortostan/acts",
    "error": "RuntimeError: russia-bashkortostan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:09:25Z",
+   "finished": "2026-12-29T15:04:14Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-bashkortostan",
-   "started": "2026-12-26T21:09:24Z",
+   "started": "2026-12-29T15:04:13Z",
    "unexplained": 0,
    "verify": null
   }

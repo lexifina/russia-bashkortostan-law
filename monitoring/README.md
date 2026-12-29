@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Bashkortostan only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:09 UTC, Republic of Bashkortostan: Official Internet Portal of Legal Information (region02): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:04 UTC, Republic of Bashkortostan: Official Internet Portal of Legal Information (region02): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t150413z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t140413z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t130412z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t120431z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t110412z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t100413z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:04](checks/2026-12.md#ru-pravo-bashkortostan-20261229t080412z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:10](checks/2026-12.md#ru-pravo-bashkortostan-20261229t051034z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:09](checks/2026-12.md#ru-pravo-bashkortostan-20261226t210924z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:04](checks/2026-12.md#ru-pravo-bashkortostan-20261223t080418z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:10](checks/2026-12.md#ru-pravo-bashkortostan-20261223t051023z) | pravo-bashkortostan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -121,9 +129,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 05:20](checks/2026-12.md#ru-pravo-bashkortostan-20261202t052010z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:18](checks/2026-12.md#ru-pravo-bashkortostan-20261201t051805z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:15](checks/2026-11.md#ru-pravo-bashkortostan-20261130t051508z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 05:16](checks/2026-11.md#ru-pravo-bashkortostan-20261129t051605z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 05:23](checks/2026-11.md#ru-pravo-bashkortostan-20261128t052309z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:14](checks/2026-11.md#ru-pravo-bashkortostan-20261127t051453z) | pravo-bashkortostan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
